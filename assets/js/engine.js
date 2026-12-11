@@ -79,7 +79,7 @@
     var drawEv = function () {
       var f = {}; $$("select", evBox).forEach(function (s) { f[s.getAttribute("data-f")] = s.value; });
       var n = 0;
-      items.forEach(function (i) { var ok = (!f.p || i.getAttribute("data-p") === f.p) && (!f.c || i.getAttribute("data-c") === f.c) && (!f.t || i.getAttribute("data-t") === f.t); i.hidden = !ok; if (ok) n++; });
+      items.forEach(function (i) { var ok = (!f.p || (" " + i.getAttribute("data-p") + " ").indexOf(" " + f.p + " ") > -1) && (!f.c || i.getAttribute("data-c") === f.c) && (!f.t || i.getAttribute("data-t") === f.t); i.hidden = !ok; if (ok) n++; });
       $("[data-count]", evBox).textContent = n + (n === 1 ? " event" : " events");
       var empty = $(".empty", evBox.parentNode); if (empty) empty.hidden = n > 0;
     };
