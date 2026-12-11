@@ -1,0 +1,24 @@
+{
+  "why": "Taken from www.scimplify.com on 10 December 2026. The homepage body has class sc-home, which sets the brand swatch (--swatch--brand-500) to --figma-homepage--teal-main #267c86; its deep teal #001f24 (teal-t1) is the primary button colour and the dark sections here use it in place of black. #00525f (teal-t2) is the darker ink and #96c1c5 (teal-t3) the light tint. Headings and body use Aspekta, which is self-hosted and not on Google Fonts, so Figtree, the closest geometric sans on Google Fonts, stands in. Buttons and labels use Geist Mono, which is on Google Fonts. No logo or layout is taken from the site.",
+  "source": "https://www.scimplify.com/ and its stylesheets under /_next/static/css/",
+  "accent": "#267c86",
+  "accentInk": "#00525f",
+  "accent2": "#1e6870",
+  "accent3": "#16525a",
+  "onAccent": "#ffffff",
+  "accentHover": "#2e8f9a",
+  "heroLine": "150,193,197",
+  "night": "#001f24",
+  "paper": "#eef1f1",
+  "tiles": { "a3": "#96c1c5", "a3Ink": "#001f24", "a2": "#4f9ca5", "a1": "#267c86", "below": "#24474c" },
+  "extra": {
+    "--night-2": "#03292f",
+    "--night-3": "#0a353c",
+    "--night-line": "#17474f",
+    "--hero-bg": "#00171b"
+  },
+  "fonts": {
+    "sans": { "family": "Figtree", "weights": [300, 400, 500, 600, 700] },
+    "mono": { "family": "Geist Mono", "weights": [400, 500, 600] }
+  }
+}
